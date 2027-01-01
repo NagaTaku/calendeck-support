@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --bg: #e7e8ea; --card: #f6f6f5; --ink: #27282c; --sub: #5d5f66; --line: #27282c26; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1c1f; --card: #28292d; --ink: #ededeb; --sub: #a9abb1; --line: #ededeb26; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.85; max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+  color: var(--ink); background: var(--bg); overflow-wrap: anywhere;
+}
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+header img { width: 64px; height: 64px; border-radius: 15px; }
+h1 { font-size: 1.5rem; margin: 0; line-height: 1.4; }
+h2 { font-size: 1.1rem; margin: 2.4rem 0 .6rem; }
+h3 { font-size: 1rem; margin: 0 0 .3rem; }
+a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+ul, ol { padding-left: 1.4rem; }
+.card { background: var(--card); border-radius: 16px; padding: 1rem 1.15rem; margin: .7rem 0; }
+.card p, .card ol { margin: .3rem 0; }
+.updated { color: var(--sub); font-size: .9rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .85rem; color: var(--sub); }
